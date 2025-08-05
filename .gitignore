@@ -1,0 +1,15 @@
+/hired/.env
+/hired-server/.env
+/hired-server/node_modules
+/hired/node_modules
+/hired/build
+/hired-server/assets/*.pdf
+/hired-server/texput.log
+/hired-server/assets/*.aux
+/hired-server/assets/*.log
+/hired-server/assets/*.out
+/hired-server/assets/*.tex
+!/hired-server/assets/resume.tex
+/hired-server/.nyc_output
+/hired-server/coverage
+/node_modules
